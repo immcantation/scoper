@@ -1,5 +1,11 @@
-Version 1.6.0.999: In development
+Version 1.7.0: December 2, 2026
 -------------------------------------------------------------------------------
+
+General:
+
++ Increased required version of alakazam to >= 1.6.0, which provides
+  `groupLightGenes`, used by `split_light=TRUE`.
+
 Clonal analysis:
 
 + Reimplemented `split_light` in `identicalClones`, `hierarchicalClones`, and
